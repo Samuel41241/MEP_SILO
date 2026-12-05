@@ -1,0 +1,122 @@
+/* ---------- Section wrapper ---------- */
+.recentDeal_container {
+  background-color: var(--secondary-color-brwn);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--page-padding);
+}
+
+/* ---------- First part: heading + "Recent Deals" link ---------- */
+.fist_part {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 10.125rem;
+  margin-bottom: 2rem;
+}
+
+.left_write_h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--min-write-color);
+}
+
+.subtitle_h2 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 1.2;
+  color: #2d2d2d;
+}
+
+.recentdeal_div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #197562;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recentdeal_div:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- Second part: green card + images ---------- */
+.recentDeal_second_section_image {
+  display: flex;
+  align-items: center;
+}
+
+/* Green testimonial card */
+.janedoe {
+  flex: 0 0 26rem; /* fixed width, never shrinks */
+  min-height: 19rem;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.185rem 7rem 2.185rem 3.125rem; /* big right padding keeps text clear of the images */
+  border-radius: 30px;
+  background: var(--primary-color-grn);
+}
+
+.johndoe_fw {
+  font-size: 2.8rem;
+  color: #dadada;
+  align-self: flex-start;
+  margin-bottom: 1rem;
+}
+
+.janedoe p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.375rem;
+  line-height: 1.813rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.janedoe h4 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 1.56rem;
+  line-height: 100%;
+  color: var(--primarybtn-bgcolorbrow);
+}
+
+/* Images row: a sibling of the card, in the same flex row */
+.janedavehome {
+  flex: 1; /* fills all the space beside the card */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-left: -5rem; /* pulls the first image over the card's edge */
+  position: relative;
+  z-index: 2; /* images sit above the green card */
+}
+
+.janedavehome img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 287px;
+  aspect-ratio: 287 / 216;
+  object-fit: cover;
+  border-radius: 30px;
+  border: 10px solid #f3ecdc;
+  box-shadow: 0 10px 25px 0 #00000012;
+}

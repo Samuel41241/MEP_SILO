@@ -1,0 +1,23 @@
+.heroSection {
+  position: relative; /* new: the hero is now the reference box */
+  background-image:
+    var(--primary-gradient), url("../../assets/HeroSectionImage.jpg");
+  background-position: center;
+  background-size: cover; /* new: image fills the hero */
+  background-repeat: no-repeat; /* new */
+  display: flex;
+  justify-content: space-between;
+  padding: var(--page-padding);
+  gap: 3.75rem;
+  align-items: center;
+  min-height: 45rem;
+  min-width: 100%;
+}
+
+.playBtnWrap {
+  position: absolute;
+  top: 62%;
+  left: 77%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}

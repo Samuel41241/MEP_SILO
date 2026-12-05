@@ -1,0 +1,20 @@
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 48px 7%;
+  background: #337a4f;
+  color: #f5efe3;
+  text-align: center;
+  min-height: 13.06rem;
+}
+
+.number {
+  font-size: 3rem;
+  font-variant-numeric: tabular-nums; /* keeps digit widths equal so it doesn't jitter */
+}
+
+.label {
+  font-size: 1.3rem;
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+}

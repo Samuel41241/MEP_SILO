@@ -1,0 +1,14 @@
+.playbtn_container {
+  height: 90px;
+  width: 90px;
+  border-radius: 50%;
+  background: var(--font-nomal-color);
+  display: flex;
+  justify-content: center;
+  align-items: center; /* was flex-start, which pins the icon to the top */
+}
+
+.playIcon {
+  color: white; /* must differ from the circle colour */
+  font-size: 1.75rem;
+}
