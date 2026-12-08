@@ -1,0 +1,263 @@
+/* ---------- Page: two halves side by side ---------- */
+.LoginMainContainer {
+  display: flex;
+  min-height: 100vh;
+  background: #fff;
+  font-family: "Poppins", "Open Sans", sans-serif;
+}
+
+/* ================= LEFT: image panel ================= */
+.LoginMainContainer :global(.loginImagDiv) {
+  position: relative;
+  flex: 0 0 46.6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 1.5rem;
+  padding: 5rem 5rem 3rem;
+  box-sizing: border-box;
+  background-size: cover; /* the image comes from your inline style */
+  background-position: center;
+  color: #fff;
+}
+
+/* green tint over the photo */
+.LoginMainContainer :global(.loginImagDiv)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(86, 130, 90, 0.82);
+}
+
+.LoginMainContainer :global(.loginImagDiv) > * {
+  position: relative; /* lifts the content above the tint */
+  z-index: 1;
+  margin: 0;
+}
+
+/* logo in a white rounded card, centred */
+.LoginMainContainer :global(.loginImagDiv) > img {
+  align-self: center;
+  width: 12rem;
+  padding: 1rem;
+  box-sizing: border-box;
+  border-radius: 24px;
+  background: #f4f6f4;
+}
+
+.LoginMainContainer :global(.loginImagDiv) > div:first-of-type {
+  margin-top: 3rem;
+  font-size: 1.5rem;
+  color: #2d2d2d;
+}
+
+.LoginMainContainer :global(.loginImagDiv) > p {
+  font-size: 1.05rem;
+  line-height: 2;
+  max-width: 24rem;
+}
+
+.LoginMainContainer :global(.quotebyWiston) {
+  margin-top: 2rem;
+}
+
+.LoginMainContainer :global(.quotebyWiston) p {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.LoginMainContainer :global(.quotebyWiston) svg {
+  font-size: 0.7rem;
+  color: #2ecc71;
+}
+
+/* ================= RIGHT: form panel ================= */
+.LoginMainContainer :global(.leftHandForm) {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 2rem;
+  box-sizing: border-box;
+}
+
+/* "< Back" pinned to the top-left of the panel */
+.LoginMainContainer :global(.leftHandForm) > p {
+  align-self: flex-start;
+  margin: 0 0 1rem 2rem;
+  font-size: 0.9rem;
+  color: #6b7a99;
+  cursor: pointer;
+}
+
+.LoginMainContainer :global(.leftHandForm) > img {
+  width: 5rem;
+  margin-bottom: 0.5rem;
+}
+
+.LoginMainContainer :global(.mainLoginForm) {
+  width: 100%;
+  max-width: 23rem;
+  text-align: center;
+}
+
+.LoginMainContainer :global(.mainLoginForm) > p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.LoginMainContainer :global(.mainLoginForm) > h3 {
+  margin: 0.25rem 0 0.5rem;
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: #2d2d2d;
+}
+
+/* ---------- The form ---------- */
+.LoginMainContainer form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+.LoginMainContainer :global(.formGroup) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.LoginMainContainer :global(.formGroup) label {
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.LoginMainContainer :global(.formGroup) input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1rem;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  background: #f3f3f3;
+  font-size: 0.9rem;
+  outline: none;
+}
+
+.LoginMainContainer :global(.formGroup) input:focus {
+  border-color: #5a8259;
+  background: #fff;
+}
+
+/* ---------- Password field with the eye button ---------- */
+.LoginMainContainer :global(.passwordField) {
+  position: relative; /* reference box for the eye button */
+}
+
+.LoginMainContainer :global(.passwordField) input {
+  padding-right: 3rem; /* keeps typed text clear of the eye */
+}
+
+.LoginMainContainer :global(.eyeBtn) {
+  position: absolute;
+  top: 50%;
+  right: 0.75rem;
+  transform: translateY(-50%); /* centres it vertically inside the input */
+  padding: 0.25rem;
+  border: none;
+  background: transparent;
+  color: #8a8a8a;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.LoginMainContainer :global(.eyeBtn):hover {
+  color: #344e41;
+}
+
+/* ---------- Remember me row ---------- */
+.LoginMainContainer :global(.rememberMe) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.LoginMainContainer :global(.rememberMe) label {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #555;
+  cursor: pointer;
+}
+
+.LoginMainContainer :global(.rememberMe) span {
+  font-weight: 500;
+  color: #344e41;
+  cursor: pointer;
+}
+
+/* ---------- Log in button ---------- */
+.LoginMainContainer :global(.loginSubmitBtn) {
+  padding: 0.9rem;
+  border: none;
+  border-radius: 6px;
+  background: #5a8259;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.LoginMainContainer :global(.loginSubmitBtn):hover {
+  background: #4a6d49;
+}
+
+/* "Or Continue With" and "New here?" lines */
+.LoginMainContainer form > p {
+  margin: 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.LoginMainContainer form > p span {
+  font-weight: 600;
+  color: #2d9cdb;
+  cursor: pointer;
+}
+
+/* ---------- Google and Facebook buttons ---------- */
+.LoginMainContainer :global(.facebookGoogle) {
+  display: flex;
+  gap: 1rem;
+}
+
+.LoginMainContainer :global(.facebookGoogle) button {
+  flex: 1 1 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  padding: 0.8rem;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  font-size: 0.95rem;
+  color: #444;
+  cursor: pointer;
+}
+
+.LoginMainContainer :global(.facebookGoogle) button:first-child svg {
+  color: #db4437;
+}
+
+.LoginMainContainer :global(.facebookGoogle) button:last-child svg {
+  color: #1877f2;
+}

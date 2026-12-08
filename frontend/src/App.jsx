@@ -2,6 +2,9 @@ import { Routes, Route } from "react-router-dom";
 
 import Layout from "./components/Layout/Layout";
 import Home from "./pages/Home/Home";
+import Login from "./pages/Login/Login";
+import Register from "./pages/Register/Register";
+import EmailConfirmation from "./pages/emailConfirmation/emailConfirmation";
 
 import DevIndex from "./pages/Dev/DevIndex";
 import Header from "./components/Header/Header";
@@ -12,6 +15,11 @@ import Stats from "./components/Stats/Stats";
 import RecentDeal from "./components/RecentDeal/RecentDeal";
 import WhatToExpect from "./components/WhatToExpect/WhatToExpect";
 import Gallery from "./components/Gallery/Gallery";
+import ReviewTestimony from "./components/ReviewTestimony/ReviewTestimony";
+import MepToday from "./components/MepToday/MepToday";
+import LoginForm from "./components/LoginForm/LoginForm";
+import RegisterForm from "./components/RegisterForm/RegisterForm";
+// import EmailConfirmation from "./components/EmailConfirmation/EmailConfirmation";
 
 function App() {
   return (
@@ -21,6 +29,10 @@ function App() {
         <Route path="/" element={<Home />} />
         {/* later: <Route path="/about" element={<About />} /> */}
       </Route>
+      <Route path="/login" element={<Login />} />
+      <Route path="/register" element={<Register />} />
+
+      <Route path="emailConfirmation" element={<EmailConfirmation />} />
 
       {/* Preview routes: components alone, dev only */}
       {import.meta.env.DEV && (
@@ -34,6 +46,11 @@ function App() {
           <Route path="/dev/recentdeal" element={<RecentDeal />} />
           <Route path="/dev/whattoexpect" element={<WhatToExpect />} />
           <Route path="/dev/gallery" element={<Gallery />} />
+          <Route path="/dev/reviewtestimony" element={<ReviewTestimony />} />
+          <Route path="/dev/meptoday" element={<MepToday />} />
+          <Route path="/dev/loginform" element={<LoginForm />} />
+          <Route path="dev/registerform" element={<RegisterForm />} />
+          {/* <Route path="dev/emailconfirmation" element={<EmailConfirmation />} /> */}
         </>
       )}
     </Routes>
