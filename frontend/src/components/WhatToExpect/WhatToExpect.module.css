@@ -1,0 +1,138 @@
+/* ---------- Section: two columns (content | green card) ---------- */
+.WhatToExpect_cotainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 3.75rem;
+  min-height: 46.25rem; /* was a fixed height */
+  padding: 6.25rem;
+  background: #344e41;
+}
+
+/* ---------- Left column: heading, then image + features in a row ---------- */
+.right_hand_main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: auto 1fr; /* image | features */
+  column-gap: 1.5rem;
+  align-items: center;
+}
+
+.whatToExpect_first_txt {
+  grid-column: 1 / -1; /* the heading spans both columns */
+  margin-bottom: 3rem;
+}
+
+.whatToExpect_first_txt h2 {
+  color: #f3ecdc;
+  font-size: clamp(1.75rem, 3vw, 2.8rem);
+  line-height: 1.3;
+}
+
+/* ---------- Image with the play button on top ---------- */
+.img_plybtn {
+  position: relative; /* reference box for the play button */
+  width: 23.5rem;
+}
+
+.img_plybtn_img {
+  display: block;
+  width: 100%;
+  height: 18.875rem;
+  object-fit: cover;
+  border-radius: 30px;
+  border: 10px solid #f3ecdc;
+}
+
+.WhatToExpect_PlayBtn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+/* ---------- Features list (right of the image) ---------- */
+.whatToExpect_righthandside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: #f3ecdc;
+  margin-left: 20px;
+}
+
+.WhatToExpect_cotainer :global(.right_hand_side_WhatToExpect) {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.WhatToExpect_cotainer :global(.right_hand_side_WhatToExpect) svg {
+  flex: 0 0 2.5rem; /* fixed width so all three texts line up */
+  width: 2.5rem;
+  font-size: 2rem;
+  color: #9bb08f;
+}
+
+.WhatToExpect_cotainer :global(.rtup) h2 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  margin-bottom: 0.4rem;
+}
+
+.WhatToExpect_cotainer :global(.rtup) p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.05rem;
+  opacity: 0.85;
+}
+
+/* ---------- Right column: the lighter green card ---------- */
+.WhatToExpect_cotainer :global(.left_hand_main_writ_container) {
+  flex: 0 0 23rem; /* fixed width card */
+  padding: 3rem;
+  border-radius: 30px;
+  background: #3d5a43;
+  color: #f3ecdc;
+}
+
+.WhatToExpect_cotainer :global(.left_hand_main_writ_container) > svg {
+  font-size: 2.8rem;
+  color: #dadada;
+  margin-bottom: 1.25rem;
+}
+
+.WhatToExpect_cotainer :global(.write_up_left_hand) h3 {
+  font-family: "Open Sans", sans-serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 1.375rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+
+.WhatToExpect_cotainer :global(.write_up_left_hand) p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  opacity: 0.85;
+  margin-bottom: 1.5rem;
+}
+
+.WhatToExpect_cotainer :global(.fnt_aws_texts) {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.WhatToExpect_cotainer :global(.fnt_aws_text) {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.WhatToExpect_cotainer :global(.fnt_aws_text) svg {
+  color: #f3ecdc; /* cream circle, the check shows the green through it */
+  font-size: 1.25rem;
+}

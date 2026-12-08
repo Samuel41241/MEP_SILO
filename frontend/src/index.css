@@ -134,3 +134,40 @@ body {
   max-width: 700px;
   font-family: var(--primaryfontmin);
 }
+.textParagraph {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 15%;
+  text-transform: uppercase;
+  color: #a3b18a;
+}
+
+/* TEXT */
+.textParagraphBold {
+  font-family: Abril Fatface;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 45px;
+  color: #f3ecdc;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+/* IMAGE */
+.img_with_border {
+  width: 23.5rem;
+  height: 18.875rem;
+  gap: 10px;
+
+  opacity: 1;
+  border-radius: 30px;
+  border: 10px;
+  border: 10px solid #f3ecdc;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}

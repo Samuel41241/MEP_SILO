@@ -1,0 +1,170 @@
+/* =========================================================
+   Gallery section
+   Figma: 1440 wide, padding 100px, gap 35px, background #F3ECDC
+   Content width = 1440 - 200 = 1240px
+   Row 1: 600 + 290 + 290, Row 2: 393.33 x 3, gap 30px, height 300px
+   ========================================================= */
+
+/* ---------- Section ---------- */
+.galleryMainContainer {
+  box-sizing: border-box;
+
+  margin: 0 auto;
+  padding: var(--page-padding);
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+  background: #f3ecdc;
+}
+
+/* ---------- Top title ---------- */
+.galleryMainContainer :global(.galleryTopDiv) {
+  text-align: center;
+}
+
+.galleryMainContainer :global(.galleryTopDiv) p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--min-write-color);
+  margin-bottom: 0.75rem;
+}
+
+.galleryMainContainer :global(.galleryTopDiv) h2 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 2.5rem;
+  color: #2d2d2d;
+}
+
+/* ---------- Image area: flex-wrap with exact Figma sizes ---------- */
+.galleryMainContainer :global(.galleryImagDiv) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* The wrapper disappears: its 5 images become direct flex items */
+.galleryMainContainer :global(.otherGalleryImgs) {
+  display: contents;
+}
+
+/* Every image: 300px tall, 30px corners */
+.galleryMainContainer :global(.otherGalleryImgs) img {
+  height: 300px;
+  min-width: 0;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+/* ----- Row 1: big card (600) + image 2 (290) + image 3 (290) ----- */
+/* (100% - 60px) = row width minus the two 30px gaps = 1180px at full size */
+.galleryMainContainer :global(.firstImgBtn) {
+  flex: 0 0 calc((100% - 60px) * 600 / 1180);
+  height: 300px;
+}
+
+.galleryMainContainer :global(.otherGalleryImgs) img:nth-child(1) {
+  flex: 0 0 calc((100% - 60px) * 290 / 1180);
+}
+
+/* last item of the row takes whatever is left, so rounding can't wrap it */
+.galleryMainContainer :global(.otherGalleryImgs) img:nth-child(2) {
+  flex: 1 1 0;
+}
+
+/* ----- Row 2: three equal images (393.33px each) ----- */
+.galleryMainContainer :global(.otherGalleryImgs) img:nth-child(3),
+.galleryMainContainer :global(.otherGalleryImgs) img:nth-child(4) {
+  flex: 0 0 calc((100% - 60px) / 3);
+}
+
+.galleryMainContainer :global(.otherGalleryImgs) img:nth-child(5) {
+  flex: 1 1 0;
+}
+
+/* ---------- Big card: photo + tint + text + play button ---------- */
+.galleryMainContainer :global(.firstImgBtn) {
+  position: relative; /* reference box for the layers inside */
+  overflow: hidden; /* clips the photo to the rounded corners */
+  border-radius: 30px;
+}
+
+/* Layer 0: the photo fills the card */
+.galleryMainContainer :global(.firstImgBtn) > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Layer 1: green tint */
+.galleryMainContainer :global(.firstImgBtn)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(52, 78, 65, 0.9) 0%,
+    rgba(52, 78, 65, 0.35) 100%
+  );
+}
+
+/* Layer 2: text (Figma: padding 35px, gap 20px) */
+.galleryMainContainer :global(.writeUp_on_img) {
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  padding: 35px;
+  color: #f3ecdc;
+}
+
+.galleryMainContainer :global(.writeUp_on_img) h3 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  max-width: 12rem; /* wraps "Ultra modern / properties" onto two lines */
+  margin: 0;
+}
+
+.galleryMainContainer :global(.writeUp_on_img) p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #fff;
+  margin: 0;
+}
+
+/* Layer 2: play button, pinned to the right side of the card */
+.galleryMainContainer :global(.galleryPlayBtnDiv) {
+  position: absolute;
+  z-index: 2;
+  top: 60%;
+  left: 87%;
+  transform: translate(-50%, -50%) scale(0.6); /* shrinks the 90px button to about 54px */
+}
+
+/* ---------- Bottom link ---------- */
+.galleryMainContainer > p {
+  text-align: center;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2d2d2d;
+}
+
+.galleryMainContainer > p span {
+  margin-left: 0.5rem;
+  color: #197562;
+  cursor: pointer;
+}

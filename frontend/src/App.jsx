@@ -10,6 +10,8 @@ import PlayBtn from "./components/PlayBtn/PlayBtn";
 import Footer from "./components/Footer/Footer";
 import Stats from "./components/Stats/Stats";
 import RecentDeal from "./components/RecentDeal/RecentDeal";
+import WhatToExpect from "./components/WhatToExpect/WhatToExpect";
+import Gallery from "./components/Gallery/Gallery";
 
 function App() {
   return (
@@ -30,6 +32,8 @@ function App() {
           <Route path="/dev/footer" element={<Footer />} />
           <Route path="/dev/stats" element={<Stats />} />
           <Route path="/dev/recentdeal" element={<RecentDeal />} />
+          <Route path="/dev/whattoexpect" element={<WhatToExpect />} />
+          <Route path="/dev/gallery" element={<Gallery />} />
         </>
       )}
     </Routes>

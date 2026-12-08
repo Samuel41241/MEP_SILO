@@ -3,7 +3,8 @@ import HeroSection from "../../components/HeroSection/HeroSection";
 
 import Stats from "../../components/Stats/Stats";
 import RecentDeal from "../../components/RecentDeal/RecentDeal";
-
+import WhatToExpect from "../../components/WhatToExpect/WhatToExpect";
+import Gallery from "../../components/Gallery/Gallery";
 import style from "./Home.module.css";
 
 function Home() {
@@ -13,6 +14,8 @@ function Home() {
 
       <Stats />
       <RecentDeal />
+      <WhatToExpect />
+      <Gallery />
     </section>
   );
 }
