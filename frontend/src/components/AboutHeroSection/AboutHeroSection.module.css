@@ -1,0 +1,143 @@
+/* ---------- Hero: image + tint, content on top, green link bar at the bottom ---------- */
+.heroSection {
+  --side: clamp(1.5rem, 6vw, 7rem); /* left/right inset, matches the original */
+
+  position: relative;
+  box-sizing: border-box;
+  min-height: 48rem;
+  display: flex;
+  flex-direction: column; /* content on top, link bar underneath */
+  overflow: hidden;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(52, 78, 65, 0.92) 0%,
+      rgba(52, 78, 65, 0.78) 50%,
+      rgba(52, 78, 65, 0.5) 100%
+    ),
+    url("../../assets/aboutsectionhero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ---------- Text block ---------- */
+.write_up {
+  flex: 1; /* takes all the height above the link bar */
+  box-sizing: border-box;
+  padding: 9rem var(--side) 4rem; /* the 9rem top leaves room for the floating header */
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 3rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.9rem;
+  color: #f3ecdc;
+}
+
+.breadcrumb a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.breadcrumb a:hover {
+  text-decoration: underline;
+}
+
+.eyebrow {
+  margin: 0 0 1.25rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #a9b88d;
+}
+
+.write_up h1 {
+  max-width: 58rem; /* wraps after "better-" like the original */
+  margin: 0 0 1.75rem;
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: clamp(2.4rem, 4.2vw, 4.2rem);
+  line-height: 1.15;
+  color: #f3ecdc;
+}
+
+.lead {
+  max-width: 41rem;
+  margin: 0 0 2.5rem;
+  font-family: "Open Sans", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.75;
+  color: #f3ecdc;
+}
+
+/* ---------- Buttons: filled green + outlined cream ---------- */
+.hero_section_btn {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.hero_section_btn > button {
+  height: 3.5rem;
+  padding: 0 2rem;
+  margin: 0; /* removes your old side margins; gap does the spacing */
+  border-radius: 999px;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+/* second button becomes an outline, overriding primary_btn_brown */
+.hero_section_btn > button:last-child {
+  background: transparent;
+  border: 1px solid #f3ecdc;
+  color: #f3ecdc;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.hero_section_btn > button:last-child:hover {
+  background: #f3ecdc;
+  color: #344e41;
+}
+
+/* ---------- Green link bar at the bottom ---------- */
+.heroSection :global(.aboutLinksDiv) {
+  background: #337a4f;
+  overflow-x: auto; /* scrolls sideways on small screens */
+}
+
+.nav_link {
+  display: flex;
+  align-items: center;
+  gap: 2.1rem;
+  padding: 1.35rem calc(var(--side) + 1rem);
+  white-space: nowrap;
+}
+
+.link_item {
+  font-family: "Open Sans", sans-serif;
+  font-size: 1rem;
+  color: #f3ecdc;
+  text-decoration: none;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.link_item:hover {
+  opacity: 1;
+  text-decoration: underline;
+}

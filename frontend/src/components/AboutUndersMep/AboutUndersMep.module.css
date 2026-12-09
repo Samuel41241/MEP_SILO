@@ -1,0 +1,355 @@
+/* ---------- Section wrapper ---------- */
+.recentDeal_container {
+  background-color: var(--secondary-color-brwn);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--page-padding);
+}
+
+/* ---------- First part: heading + "Recent Deals" link ---------- */
+.fist_part {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 10.125rem;
+  margin-bottom: 2rem;
+}
+
+.left_write_h5 {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--min-write-color);
+}
+
+.subtitle_h2 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 45px;
+  line-height: 1.2;
+  color: #2d2d2d;
+}
+
+.recentdeal_div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #197562;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.recentdeal_div:hover {
+  transform: scale(1.1);
+}
+
+/* ---------- Second part: green card + images ---------- */
+.recentDeal_second_section_image {
+  display: flex;
+  align-items: center;
+}
+
+/* Green testimonial card */
+.janedoe {
+  flex: 0 0 26rem; /* fixed width, never shrinks */
+  min-height: 19rem;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.185rem 7rem 2.185rem 3.125rem; /* big right padding keeps text clear of the images */
+  border-radius: 30px;
+  background: var(--primary-color-grn);
+}
+
+.johndoe_fw {
+  font-size: 2.8rem;
+  color: #dadada;
+  align-self: flex-start;
+  margin-bottom: 1rem;
+}
+
+.janedoe p {
+  font-family: "Open Sans", sans-serif;
+  font-weight: 600;
+  font-style: italic;
+  font-size: 1.375rem;
+  line-height: 1.813rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+.janedoe h4 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 1.56rem;
+  line-height: 100%;
+  color: var(--primarybtn-bgcolorbrow);
+}
+
+/* Images row: a sibling of the card, in the same flex row */
+.janedavehome {
+  flex: 1; /* fills all the space beside the card */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+  margin-left: -5rem; /* pulls the first image over the card's edge */
+  position: relative;
+  z-index: 2; /* images sit above the green card */
+}
+
+.janedavehome img {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 287px;
+  aspect-ratio: 287 / 216;
+  object-fit: cover;
+  border-radius: 30px;
+  border: 10px solid #f3ecdc;
+  box-shadow: 0 10px 25px 0 #00000012;
+}
+
+/* Mep-silo History */
+/* Section: row, so left and right sit side by side */
+.mep_silo_history {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 3.75rem;
+  padding: var(--page-padding);
+  margin-top: 5rem;
+  margin-bottom: 5rem;
+  /* removed: fixed height, column direction, red background */
+}
+
+/* Left: the positioned container for the overlap */
+.mepsiloHistory_image {
+  position: relative; /* reference box for the absolute children */
+  flex: 0 0 36.875rem;
+  height: 38.8125rem;
+}
+
+.image_1,
+.image_2 {
+  position: absolute;
+  width: 24.375rem;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.image_1 {
+  top: 0;
+  left: 0;
+  height: 32.5rem;
+  z-index: 1;
+}
+
+.image_2 {
+  bottom: 0;
+  right: 0; /* starts 12.5rem from the left, so it overlaps image 1 */
+  height: 31.1875rem;
+  border: 12px solid #f3ecdc;
+  box-shadow: 0 10px 25px 0 #00000012;
+  z-index: 2; /* above image 1 */
+}
+
+.satisfiedCustomers {
+  position: absolute;
+  left: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 3; /* above both images */
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  border-radius: 20px;
+  background: var(--primary-color-grn);
+  color: #fff;
+}
+
+/* Right */
+.right_hand_wrapper {
+  flex: 0.9;
+  display: flex;
+  flex-direction: column;
+
+  justify-content: space-between;
+  width: 36.875rem;
+  height: 38.8125;
+  gap: 1.8rem;
+  opacity: 1;
+  padding-top: 3.75rem;
+  padding-bottom: 3.75rem;
+
+  margin-left: 5rem;
+}
+
+.write_awesome {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.write_awesome p {
+  font-family: Abril Fatface;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 21px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.percentage {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-size: 2.8125rem;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #a3b18a;
+}
+.percentage sup {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 18px;
+  line-height: 29px;
+  letter-spacing: 0%;
+  color: #ffffffbf;
+}
+.custParagraph {
+  font-family: Abril Fatface;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 21px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #f3ecdc;
+}
+.first_part {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.first_part p {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 15%;
+  text-transform: uppercase;
+  color: #a3b18a;
+}
+.first_part img {
+  width: 7.1875rem;
+  height: 4.625rem;
+
+  opacity: 1;
+  padding-right: 10rem;
+}
+.second_part_writeup h2 {
+  font-family: var(--heroprimaryfont);
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 2.8125rem;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.second_part_writeup p {
+  font-family: var(--primaryfontmin);
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 1.2rem;
+
+  line-height: 1.7rem;
+  letter-spacing: 0%;
+  color: #6e6e6e;
+}
+
+/* SelectType */
+.selectType {
+  display: flex;
+  flex-direction: column;
+  padding: var(--page-padding);
+  margin-bottom: 5rem;
+}
+.selectTyperCards {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.selecTypeCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  width: 393.3333435058594px;
+  height: 328px;
+  padding: 50px;
+  gap: 25px;
+  opacity: 1;
+  border-radius: 30px;
+  background: #f9f9f9;
+  align-items: center;
+}
+
+.first_selectType_writeUp {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.first_selectType_writeUp {
+  font-family: Abril Fatface;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 45px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.seletType_first_para {
+  font-family: Open Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 15px;
+  line-height: 100%;
+  letter-spacing: 15%;
+  text-align: center;
+  text-transform: uppercase;
+  color: #a3b18a;
+}
+.selectTypeCard_h3 {
+  color: #344e41;
+  font-family: Abril Fatface;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.selectTypeCard_Type_Awesome {
+  width: 33.75px;
+  height: 33.75px;
+
+  opacity: 1;
+  top: 5.63px;
+  left: 5.63px;
+  color: #a3b18a;
+}

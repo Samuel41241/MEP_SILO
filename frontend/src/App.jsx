@@ -3,6 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import { PATHS } from "./routes/paths";
 import Layout from "./components/Layout/Layout";
 import Home from "./pages/Home/Home";
+import About from "./pages/About/About";
 import Login from "./pages/Login/Login";
 import Register from "./pages/Register/Register";
 import EmailConfirmation from "./pages/emailConfirmation/emailConfirmation";
@@ -21,6 +22,10 @@ import MepToday from "./components/MepToday/MepToday";
 import LoginForm from "./components/LoginForm/LoginForm";
 import RegisterForm from "./components/RegisterForm/RegisterForm";
 import SideBar from "./components/Dashboard/SideBar/SideBar";
+import AboutHeroSection from "./components/AboutHeroSection/AboutHeroSection";
+import AboutUndersMep from "./components/AboutUndersMep/AboutUndersMep";
+import ChallengeSection from "./components/ChallengeSection/ChallengeSection";
+import AboutFacilsol from "./components/AboutFacilsol/AboutFacilsol";
 
 function App() {
   return (
@@ -28,6 +33,7 @@ function App() {
       {/* Real pages, wrapped with Header and Footer */}
       <Route element={<Layout />}>
         <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
         {/* later: <Route path="/about" element={<About />} /> */}
       </Route>
       <Route path={PATHS.login} element={<Login />} />
@@ -52,6 +58,10 @@ function App() {
           <Route path="/dev/loginform" element={<LoginForm />} />
           <Route path="dev/registerform" element={<RegisterForm />} />
           <Route path="dev/sidebar" element={<SideBar />} />
+          <Route path="dev/aboutherosection" element={<AboutHeroSection />} />
+          <Route path="dev/aboutundersmep" element={<AboutUndersMep />} />
+          <Route path="dev/challengesection" element={<ChallengeSection />} />
+          <Route path="dev/aboutfacilsol" element={<AboutFacilsol />} />
         </>
       )}
     </Routes>
