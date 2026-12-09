@@ -10,6 +10,8 @@ import {
 import { faFacebook, faGoogle } from "@fortawesome/free-brands-svg-icons";
 import loginImage from "../../assets/loginImage.jpg";
 import logo from "../../assets/MEP_Silo_Logo.svg";
+import { Link } from "react-router-dom";
+import { PATHS } from "../../routes/paths";
 
 function Login() {
   const [showPassword, setShowPassword] = useState(false); // new: false = hidden
@@ -38,7 +40,7 @@ function Login() {
       {/* Right hand side: form (your comment said "Left" twice) */}
       <div className="leftHandForm">
         <p>
-          <span>&lt;</span> Back
+          <span>&lt;</span> <Link to={PATHS.home}> Back</Link>
         </p>
         <img src={logo} alt="Mep Silo logo" />
         <div className="mainLoginForm">
@@ -95,7 +97,10 @@ function Login() {
             </div>
 
             <p>
-              New here? <span>Create an account</span>
+              New here?{" "}
+              <span>
+                <Link to={PATHS.register}>Create an account</Link>
+              </span>
             </p>
           </form>
         </div>

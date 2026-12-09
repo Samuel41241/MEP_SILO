@@ -1,0 +1,116 @@
+.sideBarContainer {
+  box-sizing: border-box;
+  width: 17rem;
+  height: 100vh;
+  padding-top: 1.3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 1px solid #e3e8ef;
+  background: #fff;
+  font-family: var(--sidebarfont);
+}
+
+.sideBarContainer > img {
+  width: 123.8px;
+  height: 92px;
+  margin-bottom: 3rem;
+}
+
+/* ---------- Menu ---------- */
+.sideBarContainer nav {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.sideLink {
+  display: flex;
+  align-items: center;
+  gap: 1.3rem;
+  padding: 0.75rem 1rem;
+  color: #3d4a5c;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.sideIcon {
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  color: #7a8aa3;
+}
+
+.sideLink:hover {
+  background: #588157;
+  color: #fff;
+}
+
+/* the icon turns white when its row is hovered, not only when the icon is */
+.sideLink:hover .sideIcon {
+  color: #fff;
+}
+
+.sideLink:global(.active) {
+  background: #e8eef5;
+  font-weight: 600;
+}
+
+/* ---------- User footer ---------- */
+.sideBarContainer :global(.userLogWrapper) {
+  margin-top: auto; /* pushes the footer to the bottom */
+  width: 100%;
+  box-sizing: border-box;
+  padding: 1.25rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  border-top: 1px solid #eef0f3; /* the thin line above the footer */
+}
+
+.sideBarContainer :global(.userAvatar) {
+  flex: 0 0 2.75rem; /* fixed circle size, never shrinks */
+  height: 2.75rem;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #edf1ed;
+  color: #5a8259;
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.sideBarContainer :global(.userLogName) {
+  flex: 1; /* takes the space between avatar and icon */
+  min-width: 0;
+}
+
+.sideBarContainer :global(.userLogName) h4 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.sideBarContainer :global(.userLogName) p {
+  margin: 0.15rem 0 0;
+  font-size: 0.75rem;
+  color: #6b7a90;
+}
+
+.sideBarContainer :global(.logoutBtn) {
+  padding: 0.4rem;
+  border: none;
+  background: transparent;
+  color: #e05d5d; /* the red in your screenshot */
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.sideBarContainer :global(.logoutBtn):hover {
+  color: #c0392b;
+}

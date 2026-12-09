@@ -9,6 +9,8 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import loginImage from "../../assets/loginImage.jpg";
 import logo from "../../assets/MEP_Silo_Logo.svg";
+import { Link } from "react-router-dom";
+import { PATHS } from "../../routes/paths";
 
 function RegisterForm() {
   // one switch per password field
@@ -39,7 +41,7 @@ function RegisterForm() {
       {/* Right hand side: form */}
       <div className="leftHandForm">
         <p>
-          <span>&lt;</span> Back
+          <span>&lt;</span> <Link to={PATHS.home}> Back</Link>
         </p>
         <img src={logo} alt="Mep Silo logo" />
         <div className="mainLoginForm">
@@ -115,7 +117,10 @@ function RegisterForm() {
 
             {/* The original design says "Register Here", but this link should go to login */}
             <p>
-              Already have an account? <span>Login Here</span>
+              Already have an account?{" "}
+              <span>
+                <Link to={PATHS.login}>Login Here</Link>
+              </span>
             </p>
           </form>
         </div>

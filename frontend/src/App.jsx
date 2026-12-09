@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 
+import { PATHS } from "./routes/paths";
 import Layout from "./components/Layout/Layout";
 import Home from "./pages/Home/Home";
 import Login from "./pages/Login/Login";
@@ -19,7 +20,7 @@ import ReviewTestimony from "./components/ReviewTestimony/ReviewTestimony";
 import MepToday from "./components/MepToday/MepToday";
 import LoginForm from "./components/LoginForm/LoginForm";
 import RegisterForm from "./components/RegisterForm/RegisterForm";
-// import EmailConfirmation from "./components/EmailConfirmation/EmailConfirmation";
+import SideBar from "./components/Dashboard/SideBar/SideBar";
 
 function App() {
   return (
@@ -29,10 +30,10 @@ function App() {
         <Route path="/" element={<Home />} />
         {/* later: <Route path="/about" element={<About />} /> */}
       </Route>
-      <Route path="/login" element={<Login />} />
-      <Route path="/register" element={<Register />} />
+      <Route path={PATHS.login} element={<Login />} />
+      <Route path={PATHS.register} element={<Register />} />
 
-      <Route path="emailConfirmation" element={<EmailConfirmation />} />
+      <Route path={PATHS.emailConfirmation} element={<EmailConfirmation />} />
 
       {/* Preview routes: components alone, dev only */}
       {import.meta.env.DEV && (
@@ -50,7 +51,7 @@ function App() {
           <Route path="/dev/meptoday" element={<MepToday />} />
           <Route path="/dev/loginform" element={<LoginForm />} />
           <Route path="dev/registerform" element={<RegisterForm />} />
-          {/* <Route path="dev/emailconfirmation" element={<EmailConfirmation />} /> */}
+          <Route path="dev/sidebar" element={<SideBar />} />
         </>
       )}
     </Routes>
