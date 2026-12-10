@@ -1,7 +1,10 @@
 import style from "./HeroSection.module.css";
 import PlayBtn from "../PlayBtn/PlayBtn";
+import { useNavigate } from "react-router-dom";
+import { PATHS } from "../../routes/paths";
 
 function HeroSection() {
+  const navigate = useNavigate();
   return (
     <section className={style.heroSection}>
       <div className={style.write_up}>
@@ -11,13 +14,24 @@ function HeroSection() {
           Community
         </h1>
         <p className="font-normal">
-          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Perspiciatis
-          totam fuga rerum rem impedit eaque voluptates! Consequuntur
-          reprehenderit doloribus error.
+          Simplify the way you manage markets, estates and plazas. Connect
+          people,
+          <br /> properties and operations through one intelligent
+          infrastructure management platform.
         </p>
         <div className={style.hero_section_btn}>
-          <button className="primary_btn_green">LOGIN</button>
-          <button className="primary_btn_brown">SIGNUP</button>
+          <button
+            className="primary_btn_green"
+            onClick={() => navigate(PATHS.login)}
+          >
+            LOGIN
+          </button>
+          <button
+            className="primary_btn_brown"
+            onClick={() => navigate(PATHS.register)}
+          >
+            SIGNUP
+          </button>
         </div>
       </div>
 

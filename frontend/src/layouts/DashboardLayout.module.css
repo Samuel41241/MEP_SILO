@@ -1,0 +1,11 @@
+.shell {
+  display: flex;
+  height: 100vh;
+  background: #f5f7fa;
+}
+
+.main {
+  flex: 1;
+  min-width: 0; /* lets wide tables shrink instead of overflowing */
+  overflow-y: auto; /* only the content scrolls, the sidebar stays fixed */
+}

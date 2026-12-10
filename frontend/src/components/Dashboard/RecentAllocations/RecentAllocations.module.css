@@ -1,0 +1,119 @@
+.card {
+  box-sizing: border-box;
+  min-height: 18.5rem;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e6ebf1;
+  border-radius: 14px;
+  background: #fff;
+  overflow: hidden; /* clips the green header to the rounded corners */
+  font-family: "Inter", "Open Sans", sans-serif;
+}
+
+/* ---------- Title row ---------- */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 1.1rem 1.4rem 0.9rem;
+}
+
+.header h3 {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #111;
+}
+
+.header p {
+  margin: 0.2rem 0 0;
+  font-size: 0.75rem;
+  color: #5f6b7a;
+}
+
+.header a {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #4a7a49;
+  text-decoration: none;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- Table ---------- */
+.tableWrap {
+  flex: 1;
+  overflow-x: auto; /* sideways scroll on narrow screens */
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse; /* removes the gaps between cells */
+  text-align: left;
+}
+
+.table thead {
+  background: #5a8259;
+  color: #fff;
+}
+
+.table th {
+  padding: 0.8rem 1.4rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.table td {
+  padding: 0.9rem 1.4rem;
+  border-bottom: 1px solid #eef1f5;
+  font-size: 0.8rem;
+  color: #333;
+}
+
+.table td strong {
+  display: block;
+  color: #111;
+}
+
+.table td span:not(.badge) {
+  font-size: 0.72rem;
+  color: #7a8696;
+}
+
+.table tbody tr:hover {
+  background: #f8faf8;
+}
+
+.empty {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #8a94a6;
+}
+
+/* ---------- Status pills ---------- */
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+.approved {
+  background: #e3f2e6;
+  color: #2f7a43;
+}
+.pending {
+  background: #fdf0d5;
+  color: #a8741a;
+}
+.rejected {
+  background: #fbe3e3;
+  color: #b83b3b;
+}

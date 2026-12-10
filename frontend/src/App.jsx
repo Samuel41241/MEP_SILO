@@ -7,6 +7,9 @@ import About from "./pages/About/About";
 import Login from "./pages/Login/Login";
 import Register from "./pages/Register/Register";
 import EmailConfirmation from "./pages/emailConfirmation/emailConfirmation";
+import DashboardLayout from "./layouts/DashboardLayout";
+import DashboardOverview from "./pages/Dashboard/DashboardOverview";
+import ProtectedRoute from "./routes/ProtectedRoute";
 
 import DevIndex from "./pages/Dev/DevIndex";
 import Header from "./components/Header/Header";
@@ -26,6 +29,9 @@ import AboutHeroSection from "./components/AboutHeroSection/AboutHeroSection";
 import AboutUndersMep from "./components/AboutUndersMep/AboutUndersMep";
 import ChallengeSection from "./components/ChallengeSection/ChallengeSection";
 import AboutFacilsol from "./components/AboutFacilsol/AboutFacilsol";
+import DashboardTopBar from "./components/Dashboard/DashboardTopBar/DashboardTopBar";
+import OnboardingBanner from "./components/Dashboard/OnboardingBanner/OnboardingBanner";
+import StatsRow from "./components/Dashboard/StatsRow/StatsRow";
 
 function App() {
   return (
@@ -35,6 +41,12 @@ function App() {
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         {/* later: <Route path="/about" element={<About />} /> */}
+      </Route>
+      {/* Real, protected (add when ready) */}
+      <Route element={<ProtectedRoute />}>
+        <Route element={<DashboardLayout />}>
+          <Route path="/dashboard" element={<DashboardOverview />} />
+        </Route>
       </Route>
       <Route path={PATHS.login} element={<Login />} />
       <Route path={PATHS.register} element={<Register />} />
@@ -62,6 +74,12 @@ function App() {
           <Route path="dev/aboutundersmep" element={<AboutUndersMep />} />
           <Route path="dev/challengesection" element={<ChallengeSection />} />
           <Route path="dev/aboutfacilsol" element={<AboutFacilsol />} />
+          <Route path="dev/dashboardtopBar" element={<DashboardTopBar />} />
+          <Route path="dev/onboardingbanner" element={<OnboardingBanner />} />
+          <Route path="dev/statsrow" element={<StatsRow />} />
+          <Route element={<DashboardLayout />}>
+            <Route path="/dev/dashboard" element={<DashboardOverview />} />
+          </Route>
         </>
       )}
     </Routes>
